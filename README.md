@@ -10,7 +10,7 @@ bad-antics, NullSec Framework, red team tools, log tampering
 
 ### Advanced Log Analysis & Manipulation
 
-[![Discord](https://img.shields.io/badge/🔑_GET_KEYS-x.com/AnonAntics-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://x.com/AnonAntics)
+[![X/Twitter](https://img.shields.io/badge/🔑_GET_KEYS-x.com/AnonAntics-5865F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnonAntics)
 [![GitHub](https://img.shields.io/badge/GitHub-bad--antics-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bad-antics)
 [![License](https://img.shields.io/badge/License-NLW--XXX-red?style=for-the-badge)](LICENSE)
 
@@ -74,7 +74,7 @@ scala logwipe.scala wipe-bin --user attacker
 
 <div align="center">
 
-**[Discord](https://x.com/AnonAntics)** • **[GitHub](https://github.com/bad-antics)**
+**[Twitter](https://x.com/AnonAntics)** • **[GitHub](https://github.com/bad-antics)**
 
 *Made with 💀 by bad-antics*
 
